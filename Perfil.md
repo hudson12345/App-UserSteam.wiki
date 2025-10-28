@@ -1,6 +1,6 @@
 # Tela de Perfil
 
-Mostra os dados do perfil Steam consultado.
+Mostra os dados do perfil Steam buscado.
 
 
 ## Widgets
