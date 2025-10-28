@@ -1,4 +1,4 @@
-# Tela Inicial (Perfis Steam)
+# Tela Inicial
 
 Esta é a tela inicial do aplicativo para a pesquisa dos perfis.
 
