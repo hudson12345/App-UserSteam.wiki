@@ -5,12 +5,12 @@ Mostra os dados do perfil Steam consultado.
 
 ## Widgets
 
-* **`Scaffold`:** Estrutura básica da tela.
-* **`AppBar`:** Barra superior com o nome do perfil e um botão de voltar.
+* **`Scaffold`**
+* **`AppBar`**
 * **`SingleChildScrollView`:** Permite que o conteúdo seja rolado se for muito grande.
-* **`Column`:** Organiza os widgets verticalmente, centralizando o avatar e o nome.
+* **`Column`:**
 * **`CircleAvatar`:**
-    * Exibe a imagem de perfil do usuário.
+    * Mostra a imagem de perfil do usuário.
     * **Parâmetros:** `radius` (tamanho do círculo), `backgroundImage` (carrega a URL de `avatarfull` da API).
 * **`Text`:**
     * Exibe `personaname`, status (`personastate`), visibilidade (`communityvisibilitystate`) e último logoff (`lastlogoff`).
