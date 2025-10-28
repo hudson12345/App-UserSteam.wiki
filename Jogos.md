@@ -7,7 +7,7 @@ Mostra uma lista dos 4 primeiros jogos que o usuário possui, com detalhes.
 ## Widgets
 
 * **`Scaffold`**
-* **`AppBar`**
+* **`AppBar`:** título "Jogos" e um botão de voltar.
 * **`ListView.builder`:**
     * Constrói a lista dos jogos.
     * **Parâmetros:** `itemCount` (4, para os 4 primeiros jogos), `itemBuilder` (para construir cada item da lista).
