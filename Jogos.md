@@ -2,6 +2,7 @@
 
 Mostra uma lista dos 4 primeiros jogos que o usuário possui, com detalhes.
 
+<img width="248" height="435" alt="Screenshot 2025-10-27 222723" src="https://github.com/user-attachments/assets/5886a253-5bbe-4542-9e61-6aeb7b2714c1" />
 
 ## Widgets
 
