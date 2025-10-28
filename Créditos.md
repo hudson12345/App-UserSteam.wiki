@@ -2,9 +2,10 @@
 
 Informa sobre as APIs utilizadas.
 
+<img width="237" height="410" alt="Screenshot 2025-10-27 222740" src="https://github.com/user-attachments/assets/015bbd1d-18f7-4594-8075-0c2169dfaafb" />
 
 
-## Widgets Principais e Implementação
+## Widgets
 
 * **`Scaffold`**
 * **`AppBar`** título "Créditos" e um botão de voltar.
