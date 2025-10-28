@@ -2,6 +2,8 @@
 
 Mostra os dados do perfil Steam buscado.
 
+<img width="250" height="437" alt="Screenshot 2025-10-27 222707" src="https://github.com/user-attachments/assets/8e13b0d7-cbf0-4986-9cfb-55ca8eb95999" />
+
 
 ## Widgets
 
