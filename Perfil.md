@@ -8,7 +8,7 @@ Mostra os dados do perfil Steam buscado.
 ## Widgets
 
 * **`Scaffold`**
-* **`AppBar`**
+* **`AppBar`:** título com o nome do perfil e um botão de voltar.
 * **`SingleChildScrollView`:** Permite que o conteúdo seja rolado se for muito grande.
 * **`Column`:**
 * **`CircleAvatar`:**
