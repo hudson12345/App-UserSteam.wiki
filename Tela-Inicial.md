@@ -6,7 +6,7 @@ Esta é a tela inicial do aplicativo para a pesquisa dos perfis da Steam.
 
 ## Widgets
 
-* **`Scaffold`:** Estrutura básica da tela, agora com cor de fundo azul escura (`Color.fromARGB(255, 35, 72, 147)`).
+* **`Scaffold`:** Estrutura básica da tela, agora com cor de fundo azul escura
 
 * **`Appbar` (customizado):** Barra superior criada na classe `Appbar`, exibindo o título **"Perfil Steam"**.
 
