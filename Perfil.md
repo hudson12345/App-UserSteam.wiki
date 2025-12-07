@@ -7,28 +7,32 @@ Exibe as informações detalhadas do perfil Steam buscado pelo usuário.
 ## Widgets
 
 - **Scaffold**
-  - Estrutura principal da tela.
+  - Estrutura principal.
+  - Fundo azul escuro.
 
 - **AppBar**
-  - Título da página.
+  - Título exibindo o nome do usuário.
 
-- **FutureBuilder**
-  - Carrega dados do usuário.
-
-- **Column / Row**
-  - Organização dos componentes do perfil.
-
-- **CircleAvatar**
-  - Exibe o avatar do usuário.
+- **Image.network**
+  - Mostra o avatar do perfil dentro de um **Container** com bordas arredondadas.
 
 - **Text**
-  - Nome, nível, status e demais informações.
+  - Exibe nome, status, visibilidade e datas.
 
-- **ElevatedButton / IconButton**
-  - Botões de ação (ex: editar, atualizar).
+- **Icon + Text (Rows)**
+  - Blocos com:
+    - Status de visibilidade.
+    - Último login.
+    - Link do perfil.
 
-- **Container / Card**
-  - Blocos de informação do perfil.
+- **InkWell**
+  - Torna o link clicável para abrir o perfil no navegador.
 
-- **ListView / SingleChildScrollView**
-  - Permite rolagem da tela.
+- **Separadores (ColoredBox)**
+  - Linhas brancas entre as seções.
+
+- **Column**
+  - Organiza todas as informações verticalmente.
+
+- **TextButton**
+  - Botão “Jogos” que navega para a tela de jogos do usuário.
