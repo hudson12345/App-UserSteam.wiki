@@ -7,11 +7,32 @@ Informa sobre as APIs utilizadas.
 
 ## Widgets
 
-* **`Scaffold`**
-* **`AppBar`** título "Créditos" e um botão de voltar.
-* **`Padding`:** Adiciona espaçamento ao redor do conteúdo principal.
-* **`Column`:** Organiza os `Text` widgets, alinhados à esquerda.
-* **`Text`:** Mostra os títulos como "API fornecida por:", "Endpoints Utilizados:", "Documentação oficial:".
-* **`SelectableText`:**
-    * Mostra a URL da documentação.
-    * **Parâmetro:** `data` (a string da URL).
+## Principais Elementos
+
+- **Scaffold**
+  - Estrutura base da página.
+  - Define o fundo azul escuro.
+
+- **AppBar**
+  - Título: **"Créditos"**.
+  - Botão de voltar.
+
+- **Padding**
+  - Espaçamento ao redor do conteúdo principal.
+
+- **Column**
+  - Organiza os blocos de textos verticalmente.
+  - Agrupa seções como API, Endpoints e Documentação.
+
+- **Text**
+  - Exibe:
+    - Nome da API.
+    - Endpoints usados.
+    - Título das seções.
+
+- **SelectableText / Text na versão atual**
+  - Mostra a URL da documentação.
+  - Permite copiar a informação (caso use `SelectableText`).
+
+- **Center**
+  - Centraliza todo o conteúdo na tela.
